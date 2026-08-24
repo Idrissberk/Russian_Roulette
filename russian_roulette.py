@@ -114,3 +114,7 @@ class RussianRoulette():
 russian_roulette = RussianRoulette()
 while russian_roulette.run():
     russian_roulette.status
+
+# s
+# bu önemli bir edit hocam hsgfsfhsh
+# kodu değiştirmedim
